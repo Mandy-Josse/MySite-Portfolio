@@ -26,6 +26,24 @@ export const characters = [
     model: `${base}models/ReverieCharacters/SSting.glb`,
   },
   {
+    id: "harmoni",
+    name: "Harmoni",
+    number: "22",
+    model: `${base}models/ReverieCharacters/Harmoni.glb`,
+  },
+  {
+    id: "morrow",
+    name: "Morrow",
+    number: "000",
+    model: `${base}models/ReverieCharacters/Morrow.glb`,
+  },
+  {
+    id: "mischie",
+    name: "Mischie",
+    number: "39",
+    model: `${base}models/ReverieCharacters/Mischie.glb`,
+  },
+  {
     id: "ophelia",
     name: "Ophelia",
     number: "N/A",
